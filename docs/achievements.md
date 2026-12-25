@@ -42,6 +42,7 @@ All knots I untied, but the knot of death.
 **Index**
 
 - [Certificates](#certificates)
+  - [2026](#2026)
   - [2025](#2025)
   - [2024](#2024)
   - [2023](#2023)
@@ -95,8 +96,8 @@ All knots I untied, but the knot of death.
 
 | Project/Relationship   | Links                                                                  | APP Stores        | Training / Education                         |
 | ---------------------- | ---------------------------------------------------------------------- | ----------------- | -------------------------------------------- |
-| **APP: ArmanoService** | [1](https://armanoservice.ir/applications.html?utm_source=chatgpt.com) | Myket & CafeBazar    | Technical and Vocational Training on the APP |
-| **APP: AutoArmano**    | [1](https://armanoservice.ir/applications.html?utm_source=chatgpt.com) | Myket & CafeBazar | Automobile Electrical Systems Training on the APP |
+| **APP: ArmanoService** | [1](https://armanoservice.ir/applications.html) | Myket & CafeBazar    | Technical and Vocational Training on the APP with the capability of sync to a server |
+| **APP: AutoArmano**    | [1](https://armanoservice.ir/applications.html) | Myket & CafeBazar | Automobile Electrical Systems Training on the APP with the capability of sync to a server|
 
 ### 2025
 
