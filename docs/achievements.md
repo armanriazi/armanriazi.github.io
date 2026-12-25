@@ -67,7 +67,7 @@ All knots I untied, but the knot of death.
 
 ## Certificates
 
-- [Out of the box](https://armanriazi.github.io/links/#learning-profiles)
+- [Out of the current box](https://armanriazi.github.io/links/#learning-profiles)
 
 ```plaintext
 `Tips`: Horizental Scrolled, `G`: Shared on Google Drive
@@ -90,6 +90,13 @@ All knots I untied, but the knot of death.
 | -------------------------------------------------------------------------------------------------- | ------------ | ---------------- | ------------------------------------------------------------------------------------------------------------ | ------- | -------------------- |
 | All of certifications | All years | Bundled         | [G](https://drive.google.com/file/d/1uz0smDw5W4gQJaumm_QqrhdfsTHelF9j/view?usp=sharing)                                                                           | Merged PDFs | Split into the following contents             |
 
+### 2026
+
+
+Project/Relationship    |
+| -------------------------------------------------------------------------------------------------------------- | ------ | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------- |
+| APP: ArmanoService                                                                     | _   |  | _                                                                                                                      | [1](https://armanoservice.ir/applications.html) | Public documented   |
+| APP: AutoArmano                                        | _     | APP storeis: Myket & CafeBazar                                              |  [1](https://armanoservice.ir/applications.html)                                          | _ | Technical and Vocational Training on the APP   |
 
 ### 2025
 
