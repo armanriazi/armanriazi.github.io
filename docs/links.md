@@ -19,6 +19,10 @@ permalink: /links
 
 Youtube, Instagram, Twitter, Facebook, etc.
 
+#### APPs
+
+- [App stores](https://armanoservice.ir/applications.html)
+
 #### Development
 
 - [Github](http://github.com/armanriazi)
